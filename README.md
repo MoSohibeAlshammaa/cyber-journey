@@ -5,7 +5,7 @@ My learning journey in cybersecurity, Linux, and networking, with a focus on def
 I'm an Informatics Engineering student building a solid technical foundation before specialising.
 
 ## Roadmap
-- Phase 0: Setup (Git, VirtualBox, Ubuntu lab) - in progress
+- Phase 0: Setup (Git, VirtualBox, Ubuntu lab) - done
 - Phase 1: Fundamentals (networking, Linux, Python)
 - Phase 2: Security basics and defensive tools
 - Phase 3: Specialisation and cloud basics
